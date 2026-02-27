@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bal-amt">
+        <label>
+            Current Balance:
+            <input type="text" id="balance-input">
+            <button type="button" id="curr-balance" onclick="deposit()">Deposit</button>
+        </label>
+    </div>
+    <div id="user-input">
+        <label id="lines">
+            Choose no. of lines to bet on:
+            <input type="text" class="user-input" id="line-input">
+            <button type="button" class="user-button" onclick="lines()">Select</button>
+        </label>
+        <label>
+            Amount to place bet:
+            <input type="text" class="user-input" id="bet-input">
+            <button type="button" class="user-button" onclick="userBet()">Spin</button>
+        </label>
+    </div>
+
+    <div id="slot-machine">
+        <img src="assets/slot-symbol1.png" alt="c1" id="c1">
+        <img src="assets/slot-symbol2.png" alt="c2" id="c2">
+        <img src="assets/slot-symbol3.png" alt="c3" id="c3">
+    </div>
+
+    <div id="result">
+        <p id="bet-placed"></p>
+        <p><strong id="final-res"></strong></p>
+    </div>
+
+    <script src="proj.js"></script>
+</body>
+</html>

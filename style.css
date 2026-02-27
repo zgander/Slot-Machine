@@ -1,0 +1,91 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fbfae6;
+  font-family: "Roboto Mono", monospace;
+  color: #111;
+  font-size: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  row-gap: 2rem; 
+}
+
+#bal-amt {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#bal-amt label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#user-input {
+  font-size: 1.5rem;
+}
+
+#user-input label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#slot-machine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  column-gap: 1.25rem;
+}
+
+#user-input label{
+  padding-bottom: 1.25rem;
+}
+
+input[type="text"] {
+  background-color: #fbfae6;
+  color: #000000;
+  font-weight: 700;
+  font-size: 1em; 
+  border: none;
+  border-bottom: 1px solid transparent;
+  border-radius: 0;
+  vertical-align: baseline;
+  height: 2.2rem;
+  line-height: 1.2;
+  box-sizing: border-box;
+}
+
+input[type="text"]:hover {
+  border-bottom-color: #000000;
+  cursor: text;
+}
+
+#curr-balance{
+  font-size: 0.6em;
+}
+
+#user-button,
+button {       
+  font-size: 0.75em;                   
+  line-height: 1;
+}
+
+button:hover{
+  cursor: pointer;
+  background-color: #b38345;   
+}
+#slot-machine img[alt="c1"],
+#slot-machine img[alt="c2"],
+#slot-machine img[alt="c3"]{
+  display: block;
+}
