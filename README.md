@@ -41,5 +41,3 @@ If any input is invalid, an alert message is shown and the corresponding field i
 - `style.css` – Styling for the layout, typography, inputs, buttons, and slot machine.
 - `proj.js` – Game logic: handling deposits, line selection, bets, spinning reels, and determining outcomes.
 - `assets` – Slot symbol .png files used for the reel images.
-
-# Slot-Machine
